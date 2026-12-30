@@ -1,0 +1,124 @@
+{
+  "publications": [
+    {
+      "title": "TRAIN: Terrain-Aware Interactive Navigation for Quadruped Robots via Reinforcement Learning",
+      "authors": [
+        "Wei Zhu",
+        "Irfan Tito Kurniawan",
+        "Ye Zhao",
+        "Mitsuhiro Hayashibe"
+      ],
+      "venue": "IEEE Transactions on Automation Science and Engineering (2026)",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "paper": "https://doi.org/10.1109/TASE.2026.3745154"
+      }
+    },
+    {
+      "title": "Synergy of postural adaptation and exteroception for robust CPG-driven quadrupedal locomotion",
+      "authors": [
+        "Irfan Tito Kurniawan",
+        "Wei Zhu",
+        "Dai Owaki",
+        "Mitsuhiro Hayashibe"
+      ],
+      "venue": "Scientific Reports (2026)",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "paper": "https://doi.org/10.1038/s41598-026-55491-z",
+        "code": "https://github.com/titoirfan/visual_postural_cpgrl"
+      }
+    },
+    {
+      "title": "Learning Perceptive Legged Robot Locomotion in the Real World: A Systematic Review",
+      "authors": [
+        "Irfan Tito Kurniawan",
+        "Wei Zhu",
+        "Dai Owaki",
+        "Mitsuhiro Hayashibe"
+      ],
+      "venue": "IEEE Robotics & Automation Magazine (2025)",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "paper": "https://doi.org/10.1109/MRA.2025.3639794"
+      }
+    },
+    {
+      "title": "ClusterFusion: Leveraging Radar Spatial Features for Radar-Camera 3D Object Detection in Autonomous Vehicles",
+      "authors": [
+        "Irfan Tito Kurniawan",
+        "Bambang Riyanto Trilaksono"
+      ],
+      "venue": "IEEE Access (2023)",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "paper": "https://doi.org/10.1109/ACCESS.2023.3328953"
+      }
+    },
+    {
+      "title": "Improving Radar-Camera Fusion-based 3D Object Detection for Autonomous Vehicles",
+      "authors": [
+        "Irfan Tito Kurniawan",
+        "Bambang Riyanto Trilaksono"
+      ],
+      "venue": "International Conference on System Engineering and Technology (ICSET 2022)",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "paper": "https://doi.org/10.1109/ICSET57543.2022.10011030"
+      }
+    },
+    {
+      "title": "Deep Learning for Lymphoma Detection on Microscopic Images",
+      "authors": [
+        "Ammar Ammar",
+        "Irfan Tito Kurniawan",
+        "Resfyanti Nur Azizah",
+        "Hafizh Rahmatdianto Yusuf",
+        "Antonius Eko Nugroho",
+        "Ghani Faliq Mufiddin",
+        "Isa Anshori",
+        "Widyawardana Adiprawita",
+        "Hermin Aminah Usman",
+        "Okky Husain"
+      ],
+      "venue": "International Conference on Life Sciences and Biotechnology (ICOLIB 2021)",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "paper": "https://www.atlantis-press.com/proceedings/icolib-21/125979336"
+      }
+    },
+    {
+      "title": "Autonomy Design and Development for an Ultraviolet-C Healthcare Surface Disinfection Robot",
+      "authors": [
+        "Irfan Tito Kurniawan",
+        "Widyawardana Adiprawita"
+      ],
+      "venue": "International Symposium on Electronics and Smart Devices (ISESD 2021)",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "paper": "https://doi.org/10.1109/ISESD53023.2021.9501737"
+      }
+    },
+    {
+      "title": "A Method of Ultraviolet-C Surface Irradiation Simulation and Evaluation",
+      "authors": [
+        "Irfan Tito Kurniawan",
+        "Widyawardana Adiprawita"
+      ],
+      "venue": "International Symposium on Electronics and Smart Devices (ISESD 2021)",
+      "selected": 0,
+      "award": "",
+      "links": {
+        "paper": "https://doi.org/10.1109/ISESD53023.2021.9501868",
+        "code": "https://github.com/titoirfan/soca_octomap"
+      }
+    }
+  ]
+}
